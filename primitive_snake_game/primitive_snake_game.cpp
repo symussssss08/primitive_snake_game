@@ -253,5 +253,6 @@ int main()
 
     wyczyscListe(); 
     return 0; 
+
 }
 
